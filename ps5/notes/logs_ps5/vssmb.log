@@ -1,0 +1,17 @@
+7183.068 VS. Super Mario Bros. PS5 | PPSA94845 | build 0331714
+7183.075 settings: read /data/gameswitch2/PPSA94845/vssmb.ini (version 2)
+7183.105 vk: GPU PlayStation 5 GPU (RADV NAVI21) (device 0x0000), Vulkan 1.4.354
+7183.106 perf: PS5 Pro, direct memory 13232 MiB
+7183.118 vk: mode 0: 3840x2160 @ 59.940 Hz
+7183.119 vk: mode 1: 2560x1440 @ 59.940 Hz
+7183.119 vk: mode 2: 1920x1080 @ 59.940 Hz
+7183.120 vk: display 3840x2160 @ 59.940 Hz
+7183.121 vk: surface format 0: B8G8R8A8_UNORM (44)
+7183.121 vk: surface format 1: B8G8R8A8_SRGB (50)
+7183.128 vk: swapchain 3840x2160 B8G8R8A8_UNORM, 3 images
+7183.137 backdrop: 960x540
+7183.140 audio: 48 kHz stereo, grain 256, preset 1
+7183.141 pad: user 395971800 handle 54265600
+7183.143 rom: /app0/rom/vssmb.nes | VS. Super Mario Bros. | SHA-1 b21aa940728ed80c72ee23c251c96e42cc84b2d6 CRC32 98E3C75A | native (recompiled)
+7183.146 pad: triggers context 1 fire 0 star 0
+7187.340 pad: triggers context 2 fire 0 star 0
